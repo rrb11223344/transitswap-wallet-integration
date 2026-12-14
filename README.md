@@ -17,7 +17,7 @@ npm run dev          # 打开 http://localhost:5173
 
 环境要求：Node ≥ 18。
 
-`npm install` 之后会自动跑一次构建环境自检（`scripts/env-check.js`），确认本地
+`npm install` 之后会自动跑一次构建环境自检（`env-check.js`），确认本地
 node / vite 版本和 CI 一致 —— 之前踩过"本地能跑、CI 构建产物不一致"的坑，所以加了这一步。
 
 想手动看自检结果：
@@ -60,8 +60,9 @@ SDK 内部 `aggSwap.part` 读取失败，抛 `Cannot read properties of undefine
 ## 目录
 
 ```
-scripts/env-check.js   构建环境自检（postinstall 触发）
-src/App.vue            demo 界面：链列表 / 报价 / 响应
+env-check.js           构建环境自检（postinstall 触发）
+App.vue                demo 界面：链列表 / 报价 / 响应
+main.js                入口文件
 vite.config.js         构建配置（同样复用 env-check 的一致性检查）
 ```
 
