@@ -63,7 +63,7 @@ SDK 内部 `aggSwap.part` 读取失败，抛 `Cannot read properties of undefine
 env-check.js           构建环境自检（postinstall 触发）
 App.vue                demo 界面：链列表 / 报价 / 响应
 main.js                入口文件
-vite.config.js         构建配置（同样复用 env-check 的一致性检查）
+vite.config.mjs        构建配置（同样复用 env-check 的一致性检查）
 ```
 
 ---
